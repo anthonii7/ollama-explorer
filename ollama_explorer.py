@@ -8,11 +8,12 @@ Then:
     python ollama_explorer.py
 """
 
+import os
 import time
 
 import requests
 
-OLLAMA_URL = "http://localhost:11434"
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")  # set OLLAMA_URL to use Ollama on another computer
 MODEL = "llama3.2:1b"  # change this if you pulled a different model
 
 
