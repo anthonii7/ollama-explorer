@@ -167,3 +167,30 @@ if __name__ == "__main__":
         experiment_2()
         experiment_3()
         experiment_4()
+
+
+# ---------- What I observed (llama3.2:1b on my Mac, full output in output.txt) ----------
+#
+# Experiment 1 - system prompts:
+#   The system prompt changed the style much more than the facts. "Explain like I'm 5"
+#   used a toy box and a magic friend (254 words). "Senior architect" added endpoints,
+#   loose coupling, REST, SOAP, GraphQL and gRPC (345 words, the longest). With no system
+#   prompt it landed in between (301 words). None of them were short, because none of the
+#   prompts asked for a length.
+#
+# Experiment 2 - context grounding:
+#   For the question the context could not answer (deploying to the cloud), the model
+#   correctly said the context did not contain that information, and it took only 0.26s.
+#   For the answerable question it used the context, but it got the reason partly wrong:
+#   it said session_state is why values are lost, when the context says variables reset
+#   because the script re-runs. Even with the right context, a 1B model can misread it.
+#
+# Experiment 3 - timing:
+#   Time followed the length of the answer more than the length of the question:
+#   5.0s for 268 words, 7.3s for 359 words, 22.2s for 846 words. Most of the time is
+#   spent generating the output, so asking for shorter answers makes responses faster.
+#
+# Experiment 4 - temperature:
+#   At 0.1 the two runs were still not identical, but they had the same structure and the
+#   same closing sentence. At 1.0 the names and wording changed more (FocusFlow vs Lumina).
+#   Low temperature makes answers more consistent, not perfectly the same every time.

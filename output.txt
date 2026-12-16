@@ -1,0 +1,137 @@
+Ollama is running with llama3.2:1b
+
+============================================================
+EXPERIMENT 1: Same question, different system prompts
+============================================================
+--- No system prompt (5.04s, 301 words) ---
+An API, or Application Programming Interface, is like a messenger between different systems or applications. It allows different systems to communicate with each other, exchange data, and perform tasks in a coordinated and efficient way.
+
+Think of it like a phone call between two people. The phone call is like the API, and the conversation is like the data exchange between the two people. Just as the phone call allows the two people to communicate with each other, an API allows different systems to communicate with each other.
+
+An API typically consists of three main parts:
+
+1. **Client**: This is the application that makes the API call, such as a website or mobile app.
+2. **Server**: This is the API itself, which stores and manages data, and responds to requests from the client.
+3. **Gateway**: This is an intermediary that helps the client and server communicate with each other, often by converting the API call into a format that the server can understand.
+
+APIs are widely used in many areas, such as:
+
+* Data integration: APIs can bring together different data sources, such as social media platforms, to provide a unified view of the data.
+* Web services: APIs can provide a layer of abstraction between different web applications, allowing them to communicate with each other in a standardized way.
+* Mobile app development: APIs can provide a way for mobile apps to access data and services from other systems, such as maps, weather services, or payment gateways.
+* IoT (Internet of Things): APIs can provide a way for devices to communicate with each other and with the cloud, enabling the collection and analysis of data from various sources.
+
+Overall, APIs are an essential part of modern software development, enabling different systems to work together in a coordinated and efficient way.
+
+--- Explain like I'm 5 (4.20s, 254 words) ---
+Ooh, let me explain!
+An API is like a special messenger between different computers.
+
+Imagine you have a toy box full of different toys, and you want to know what toy is inside a certain box. You could go into the box and look, but it would take you a long time.
+
+An API is like having a magic box that can tell you exactly what toy is inside a certain box, without you having to go into the box yourself. It's like having a super-smart, magic friend who knows exactly what's inside.
+
+When you use an API, you send a special message to the friend (the API), saying "Hey, what's in the toy box?" And the friend (the API) tells you exactly what's inside. It's like magic, but it's real!
+
+APIs are used by lots of different things, like websites, apps, and even big computers that do lots of things at the same time. They help different parts of the world talk to each other and do things together.
+
+For example, if you want to know the weather in a certain place, you can use an API to get the weather information from a big computer that has a weather forecast for that place. And if you want to know what movie you should watch next, you can use an API to get a list of movies that are popular right now.
+
+So, APIs are like special messengers that help different parts of the world talk to each other and do things together!
+
+--- Senior architect (6.05s, 345 words) ---
+An API, or Application Programming Interface, is a set of defined rules that enable different software systems to communicate with each other. It's a standardized way of exchanging data between systems, services, or applications.
+
+Think of an API as a messenger between systems that allows them to agree on a set of rules and protocols for interacting with each other. This enables the creation of complex, integrated applications that would be difficult or impossible to build manually.
+
+An API typically consists of two main components:
+
+1. **Client**: The system that initiates communication with the API, such as a web application or mobile app.
+2. **Server**: The system that provides the API's resources, such as a database or web service.
+
+The API defines a set of endpoints, or routes, that the client can use to interact with the server. These endpoints may accept input parameters, such as query strings or headers, and return data in a specific format, such as JSON or XML.
+
+APIs are widely used in various industries, including:
+
+* Web development: RESTful APIs for web applications
+* Mobile app development: APIs for mobile apps
+* Enterprise integration: APIs for integrating different systems and services
+* Cloud services: APIs for accessing cloud-based services, such as SaaS applications
+
+APIs have several benefits, including:
+
+* **Loose coupling**: APIs enable different systems to be loosely coupled, making it easier to change or replace individual components without affecting the entire system.
+* **Reusability**: APIs can be reused across multiple systems and applications.
+* **Scalability**: APIs can be scaled horizontally, making it easier to handle increased traffic or demand.
+* **Interoperability**: APIs enable different systems to communicate with each other, even if they don't share a common programming language or framework.
+
+Common API models include:
+
+* RESTful API (Representational State of Resource)
+* SOAP API (Simple Object Access Protocol)
+* GraphQL API (Query Language for APIs)
+* gRPC API (High-performance RPC framework)
+
+In summary, an API is a standardized way of communicating between systems, enabling the creation of complex applications that would be difficult or impossible to build manually.
+
+Comparison:
+  No system prompt      301 words  5.04s
+  Explain like I'm 5    254 words  4.20s
+  Senior architect      345 words  6.05s
+
+============================================================
+EXPERIMENT 2: Answering only from context
+============================================================
+--- Answerable: Why do variables reset in Streamlit? (1.19s, 57 words) ---
+Variables reset in Streamlit because of how it stores state. According to the context, Streamlit uses `st.session_state` to store state, which means that each time the application is re-run, the state is lost. This is why `st.session_state` is used to keep values between re-runs, such as a counter, a list of chat messages, or a login token.
+
+Model said the context doesn't cover it: no
+
+--- Not answerable: How do I deploy a Streamlit app to the cloud? (0.26s, 14 words) ---
+The context does not contain information about deploying a Streamlit app to the cloud.
+
+Model said the context doesn't cover it: yes
+
+============================================================
+EXPERIMENT 3: Response time by question length
+============================================================
+Question              Q words  Answer words     Time
+Short (5 words)             5           268    5.02s
+Medium (~20 words)         22           359    7.26s
+Long (~50 words)           56           846   22.19s
+
+============================================================
+EXPERIMENT 4: Temperature 0.1 vs 1.0
+============================================================
+--- temperature 0.1, run 1 (1.01s, 47 words) ---
+Here's a one-sentence name idea and tagline for a study app:
+
+Name: "Lumina"
+Tagline: "Illuminate your learning, one study session at a time."
+
+Let me know if you'd like me to come up with more ideas or if you have any specific preferences (e.g. tone, length, etc.)!
+
+--- temperature 0.1, run 2 (0.94s, 43 words) ---
+Here's a one-sentence name idea and tagline for a study app: 
+
+"StudySphere" - "Connect, Organize, Achieve: Your Study Companion."
+
+Let me know if you'd like me to come up with more ideas or if you have any specific preferences (e.g. tone, length, etc.)!
+
+Temperature 0.1: the two runs were different
+
+--- temperature 1.0, run 1 (0.56s, 25 words) ---
+Here's a one-sentence name idea and tagline for a study app: 
+
+Name: "FocusFlow"
+
+Tagline: "Stay on track with the perfect blend of organization and focus"
+
+--- temperature 1.0, run 2 (0.60s, 25 words) ---
+Here's a one-sentence name idea and tagline for a study app: 
+
+Name: "Lumina"
+Tagline: "Illuminate your path to success with Lumina, the intelligent study companion."
+
+Temperature 1.0: the two runs were different
+
